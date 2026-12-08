@@ -3,14 +3,18 @@ from itertools import combinations, product
 from .objective import lineup_value
 
 
+def position_valid_lineups(groups, quotas):
+    for picks in product(*(combinations(group, quota) for group, quota in zip(groups, quotas))):
+        yield tuple(sorted(i for pick in picks for i in pick))
+
+
 def solve(groups, quotas, salaries, individual, compatibility, weight, minimum, maximum):
     """Enumerate all position-valid lineups and score the salary-feasible ones."""
     best = None
     best_score = float("-inf")
     explored = feasible = 0
-    for picks in product(*(combinations(group, quota) for group, quota in zip(groups, quotas))):
+    for lineup in position_valid_lineups(groups, quotas):
         explored += 1
-        lineup = tuple(sorted(i for pick in picks for i in pick))
         if not minimum <= sum(salaries[i] for i in lineup) <= maximum:
             continue
         feasible += 1

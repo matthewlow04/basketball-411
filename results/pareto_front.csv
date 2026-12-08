@@ -1,0 +1,46 @@
+candidate_count,individual_average,compatibility_average,salary_usd,lineup,lambda_min,lambda_max,sampled_lambdas,status
+40,0.854353562005,0.569223501317,120233380.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Haywood Highsmith,0.0,0.23133927320028616,0.0,Found in sweep
+40,0.844854881266,0.60078434587,121685944.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Haywood Highsmith,0.23133927320028616,0.3894804325955991,0.25,Found in sweep
+40,0.817414248021,0.621726258152,119859090.0,Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | LaMelo Ball | Haywood Highsmith,,,,No optimal weight
+40,0.813720316623,0.628848737317,123018090.0,Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | LaMelo Ball | Ausar Thompson,,,,No optimal weight
+40,0.807915567282,0.658687573109,121311654.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Haywood Highsmith,0.3894804325955991,1.0,0.5 | 0.75 | 1.0,Found in sweep
+50,0.854353562005,0.569223501317,120233380.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Haywood Highsmith,0.0,0.23133927320028616,0.0,Found in sweep
+50,0.844854881266,0.60078434587,121685944.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Haywood Highsmith,0.23133927320028616,0.3894804325955991,0.25,Found in sweep
+50,0.817414248021,0.621726258152,119859090.0,Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | LaMelo Ball | Haywood Highsmith,,,,No optimal weight
+50,0.813720316623,0.628848737317,123018090.0,Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | LaMelo Ball | Ausar Thompson,,,,No optimal weight
+50,0.807915567282,0.658687573109,121311654.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Haywood Highsmith,0.3894804325955991,1.0,0.5 | 0.75 | 1.0,Found in sweep
+60,0.854353562005,0.569223501317,120233380.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Haywood Highsmith,0.0,0.23133927320028616,0.0,Found in sweep
+60,0.847493403694,0.583774566337,116996250.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Josh Minott,,,,No optimal weight
+60,0.844854881266,0.60078434587,121685944.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Haywood Highsmith,0.23133927320028616,0.28045247760496267,0.25,Found in sweep
+60,0.837994722955,0.616253119217,118448814.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Josh Minott,,,,No optimal weight
+60,0.831662269129,0.617318647906,118717446.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Obi Toppin | Josh Minott,,,,No optimal weight
+60,0.830606860158,0.626629629188,114733126.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Kon Knueppel | Josh Minott,,,,No optimal weight
+60,0.823218997361,0.656294808076,120583999.0,Nikola Jokić | Giannis Antetokounmpo | Ty Jerome | Kadary Richmond | Josh Minott,0.28045247760496267,0.28086005791294916,,Optimal at another weight
+60,0.817941952507,0.669806639409,122399736.0,Nikola Jokić | Luka Dončić | Ty Jerome | Kon Knueppel | Josh Minott,0.28086005791294916,0.5270270171878999,0.5,Found in sweep
+60,0.801055408971,0.68496123036,118074524.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Josh Minott,0.5270270171878999,1.0,0.75 | 1.0,Found in sweep
+80,0.854353562005,0.569223501317,120233380.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Haywood Highsmith,0.0,0.23133927320028616,0.0,Found in sweep
+80,0.847493403694,0.583774566337,116996250.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Josh Minott,,,,No optimal weight
+80,0.845910290237,0.596236315457,114690533.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Grant Nelson,,,,No optimal weight
+80,0.844854881266,0.60078434587,121685944.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Haywood Highsmith,0.23133927320028616,0.23631914029269413,,Optimal at another weight
+80,0.837994722955,0.616253119217,118448814.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Josh Minott,,,,No optimal weight
+80,0.836411609499,0.62196873833,116143097.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Grant Nelson,,,,No optimal weight
+80,0.833245382586,0.638301205155,122357143.0,Victor Wembanyama | Giannis Antetokounmpo | Luka Dončić | Ty Jerome | Grant Nelson,0.23631914029269413,0.29371474148681165,0.25,Found in sweep
+80,0.823218997361,0.656294808076,120583999.0,Nikola Jokić | Giannis Antetokounmpo | Ty Jerome | Kadary Richmond | Josh Minott,,,,No optimal weight
+80,0.821635883905,0.66621814843,118278282.0,Nikola Jokić | Giannis Antetokounmpo | Ty Jerome | Kadary Richmond | Grant Nelson,0.29371474148681165,0.3484284751391517,,Optimal at another weight
+80,0.817941952507,0.669806639409,122399736.0,Nikola Jokić | Luka Dončić | Ty Jerome | Kon Knueppel | Josh Minott,,,,No optimal weight
+80,0.81635883905,0.676086377947,120094019.0,Nikola Jokić | Luka Dončić | Ty Jerome | Kon Knueppel | Grant Nelson,0.3484284751391517,0.4563637844265187,,Optimal at another weight
+80,0.801055408971,0.68496123036,118074524.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Josh Minott,,,,No optimal weight
+80,0.799472295515,0.696202208639,115768807.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Grant Nelson,0.4563637844265187,1.0,0.5 | 0.75 | 1.0,Found in sweep
+100,0.854353562005,0.569223501317,120233380.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Haywood Highsmith,0.0,0.23133927320028616,0.0,Found in sweep
+100,0.847493403694,0.583774566337,116996250.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Josh Minott,,,,No optimal weight
+100,0.845910290237,0.596236315457,114690533.0,Shai Gilgeous-Alexander | Victor Wembanyama | Giannis Antetokounmpo | Ty Jerome | Grant Nelson,,,,No optimal weight
+100,0.844854881266,0.60078434587,121685944.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Haywood Highsmith,0.23133927320028616,0.23631914029269413,,Optimal at another weight
+100,0.837994722955,0.616253119217,118448814.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Josh Minott,,,,No optimal weight
+100,0.836411609499,0.62196873833,116143097.0,Nikola Jokić | Shai Gilgeous-Alexander | Ty Jerome | Chet Holmgren | Grant Nelson,,,,No optimal weight
+100,0.833245382586,0.638301205155,122357143.0,Victor Wembanyama | Giannis Antetokounmpo | Luka Dončić | Ty Jerome | Grant Nelson,0.23631914029269413,0.29371474148681165,0.25,Found in sweep
+100,0.823218997361,0.656294808076,120583999.0,Nikola Jokić | Giannis Antetokounmpo | Ty Jerome | Kadary Richmond | Josh Minott,,,,No optimal weight
+100,0.821635883905,0.66621814843,118278282.0,Nikola Jokić | Giannis Antetokounmpo | Ty Jerome | Kadary Richmond | Grant Nelson,0.29371474148681165,0.3484284751391517,,Optimal at another weight
+100,0.817941952507,0.669806639409,122399736.0,Nikola Jokić | Luka Dončić | Ty Jerome | Kon Knueppel | Josh Minott,,,,No optimal weight
+100,0.81635883905,0.676086377947,120094019.0,Nikola Jokić | Luka Dončić | Ty Jerome | Kon Knueppel | Grant Nelson,0.3484284751391517,0.4563637844265187,,Optimal at another weight
+100,0.801055408971,0.68496123036,118074524.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Josh Minott,,,,No optimal weight
+100,0.799472295515,0.696202208639,115768807.0,Nikola Jokić | Ty Jerome | LaMelo Ball | Chet Holmgren | Grant Nelson,0.4563637844265187,1.0,0.5 | 0.75 | 1.0,Found in sweep

@@ -17,14 +17,20 @@ QUOTAS = {"Guard": 2, "Forward": 2, "Center": 1}
 
 
 def compare(candidate_count=40, weight=0.5, minimum=107_225_000, maximum=123_721_000):
-    if not 0 <= weight <= 1 or not 0 <= minimum <= maximum:
-        raise ValueError("Use a weight in [0, 1] and ordered, nonnegative salary limits.")
     players = pd.read_csv(ROOT / "data" / f"top{candidate_count}_players.csv").set_index(PLAYER_ID)
     matrix = pd.read_csv(
         ROOT / "results" / f"compatibility_matrix_{candidate_count}.csv", index_col=PLAYER_ID
     )
+    if len(players) != candidate_count:
+        raise ValueError(f"Expected {candidate_count} candidates, found {len(players)}.")
+    return compare_pool(players, matrix, weight, minimum, maximum)
+
+
+def compare_pool(players, matrix, weight=0.5, minimum=107_225_000, maximum=123_721_000):
+    if not 0 <= weight <= 1 or not 0 <= minimum <= maximum:
+        raise ValueError("Use a weight in [0, 1] and ordered, nonnegative salary limits.")
     ids = players.index
-    if (len(ids) != candidate_count or ids.hasnans or not ids.is_unique
+    if (ids.hasnans or not ids.is_unique
             or not matrix.index.is_unique or not matrix.columns.is_unique
             or set(matrix.index) != set(ids) or set(matrix.columns) != set(ids)):
         raise ValueError("Candidate and compatibility files must have identical unique player IDs.")
@@ -42,7 +48,7 @@ def compare(candidate_count=40, weight=0.5, minimum=107_225_000, maximum=123_721
         raise ValueError("Expected valid salaries, normalized scores, and a symmetric zero-diagonal matrix.")
 
     report = {
-        "candidate_count": candidate_count,
+        "candidate_count": len(players),
         "lambda": weight,
         "minimum_salary_usd": minimum,
         "maximum_salary_usd": maximum,
