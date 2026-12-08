@@ -1,0 +1,95 @@
+{
+  "candidate_count": 40,
+  "lambda": 0.5,
+  "minimum_salary_usd": 107225000,
+  "maximum_salary_usd": 123721000,
+  "lineup_quotas": {
+    "Guard": 2,
+    "Forward": 2,
+    "Center": 1
+  },
+  "brute_force": {
+    "runtime_seconds": 0.1643834999995306,
+    "lineups_checked": 115200,
+    "feasible_lineups": 8274,
+    "lineup": [
+      {
+        "Player-additional": "jokicni01",
+        "Player": "Nikola Jokić",
+        "Pos": "C",
+        "Salary_USD": 55224526.0
+      },
+      {
+        "Player-additional": "jeromty01",
+        "Player": "Ty Jerome",
+        "Pos": "SG",
+        "Salary_USD": 8781000.0
+      },
+      {
+        "Player-additional": "ballla01",
+        "Player": "LaMelo Ball",
+        "Pos": "PG",
+        "Salary_USD": 37958760.0
+      },
+      {
+        "Player-additional": "holmgch01",
+        "Player": "Chet Holmgren",
+        "Pos": "PF",
+        "Salary_USD": 13731368.0
+      },
+      {
+        "Player-additional": "highsha01",
+        "Player": "Haywood Highsmith",
+        "Pos": "SF",
+        "Salary_USD": 5616000.0
+      }
+    ],
+    "salary_usd": 121311654.0,
+    "individual_average": 0.8079155672823217,
+    "compatibility_average": 0.6586875731092009,
+    "objective": 0.7333015701957613
+  },
+  "branch_and_bound": {
+    "runtime_seconds": 0.011024900013580918,
+    "nodes_explored": 643,
+    "position_pruned": 0,
+    "salary_pruned": 157,
+    "objective_pruned": 102,
+    "lineup": [
+      {
+        "Player-additional": "jokicni01",
+        "Player": "Nikola Jokić",
+        "Pos": "C",
+        "Salary_USD": 55224526.0
+      },
+      {
+        "Player-additional": "jeromty01",
+        "Player": "Ty Jerome",
+        "Pos": "SG",
+        "Salary_USD": 8781000.0
+      },
+      {
+        "Player-additional": "ballla01",
+        "Player": "LaMelo Ball",
+        "Pos": "PG",
+        "Salary_USD": 37958760.0
+      },
+      {
+        "Player-additional": "holmgch01",
+        "Player": "Chet Holmgren",
+        "Pos": "PF",
+        "Salary_USD": 13731368.0
+      },
+      {
+        "Player-additional": "highsha01",
+        "Player": "Haywood Highsmith",
+        "Pos": "SF",
+        "Salary_USD": 5616000.0
+      }
+    ],
+    "salary_usd": 121311654.0,
+    "individual_average": 0.8079155672823217,
+    "compatibility_average": 0.6586875731092009,
+    "objective": 0.7333015701957613
+  }
+}
