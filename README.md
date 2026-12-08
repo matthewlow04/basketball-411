@@ -1,19 +1,8 @@
 # SYDE 411 NBA Lineup Optimization
 
-Group 26 selects five NBA starters from 2025–26 player data. A feasible lineup has two guards (PG or SG), two forwards (SF or PF), and one center, with a combined salary of $107.225M–$123.721M.
+Our group selected five NBA starters from 2025–26 player data. A feasible lineup has two guards (PG or SG), two forwards (SF or PF), and one center, with a combined salary of $107.225M–$123.721M.
 
 The objective is `(1 - λ) × V + λ × S`, where `V` is the mean normalized BPM of the five starters and `S` is their mean compatibility across ten player pairs. At `λ = 0.5`, the two averages receive equal weight. Preprocessing fits normalization bounds on the full eligible dataset before applying the 40% guard, 40% forward, and 20% center candidate quotas.
-
-## Run the analysis
-
-From the repository root in PowerShell, with the project virtual environment activated:
-
-```powershell
-python -m pip install -r requirements.txt
-python -m src.optimization
-python -m src.experiments
-python -m src.pareto
-```
 
 The first analysis command compares brute force with depth-first Branch and Bound on the default 40-player pool. The sweep compares them at five λ values and pool sizes from 40 to 100. The Pareto command uses the sweep results to compare its winners against the frontier obtained by enumerating feasible lineups. To refresh the player data or compatibility matrix, run [preprocessing](notebooks/01_preprocessing.ipynb) and then [compatibility](notebooks/02_compatibility.ipynb).
 
